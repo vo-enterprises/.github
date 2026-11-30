@@ -4,7 +4,7 @@
   <img alt="Vo Enterprises" src="./assets/vo-lockup-light-2400.png" width="420">
 </picture>
 
-Vo Enterprises is the parent company behind **OpenCourtVision** and the ventures that follow it — building software that gives individual athletes the production quality of professional sports broadcasting.
+Vo Enterprises, Inc. is the parent company behind **OpenCourtVision** and the ventures that follow it — building software that gives individual athletes the production quality of professional sports broadcasting.
 
 ## Flagship
 
