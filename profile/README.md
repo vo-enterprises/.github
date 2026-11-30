@@ -8,7 +8,7 @@ Vo Enterprises is the parent company behind **OpenCourtVision** and the ventures
 
 ## Flagship
 
-### [OpenCourtVision](https://github.com/vo-enterprises/OpenCourtVision)
+### <img src="./assets/ocv-mark.svg" alt="" width="24" height="24" align="absmiddle"> [OpenCourtVision](https://github.com/vo-enterprises/OpenCourtVision)
 
 Local tennis and padel match-video engine: point detection, automatic highlights, and score tracking. Analysis runs on-device — fast, private, and works on any court. MIT licensed and open to contributors.
 
