@@ -1,0 +1,17 @@
+# Vo Enterprises
+
+Vo Enterprises is the parent company behind **OpenCourtVision** and the ventures that follow it — building software that gives individual athletes the production quality of professional sports broadcasting.
+
+## Flagship
+
+### [OpenCourtVision](https://github.com/vo-enterprises/OpenCourtVision)
+
+Local tennis and padel match-video engine: point detection, automatic highlights, and score tracking. Analysis runs on-device — fast, private, and works on any court. MIT licensed and open to contributors.
+
+## Principles
+
+- Press record; the software does the rest.
+- Local-first: your footage stays on your machine.
+- Open core: the code is MIT, so anyone can build on it.
+
+More ventures to come.
