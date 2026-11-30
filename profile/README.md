@@ -25,9 +25,3 @@ Local tennis and padel match-video engine: point detection, automatic highlights
 - Open core: the code is MIT, so anyone can build on it.
 
 More ventures to come.
-
-## Brand
-
-<img src="./assets/brand-sheet.png" alt="Vo Enterprises brand identity sheet" width="760">
-
-Vector SVGs, PNGs, favicons, and full palette/typography specs live in [`brand/`](https://github.com/vo-enterprises/.github/tree/main/brand) (all typography SIL OFL 1.1: **Fraunces Italic** + **Plus Jakarta Sans**).
