@@ -68,18 +68,6 @@ We welcome contributors — whether you play racquet sports, work on computer vi
 
 ---
 
-## Brand Identity
-
-<div align="center">
-  <img src="./assets/brand-sheet.png" alt="Vo Enterprises brand identity sheet" width="760">
-</div>
-
-<br>
-
-Self-contained vector SVGs, multi-size PNGs, favicons, and full color/typography specifications live in [`brand/`](https://github.com/vo-enterprises/.github/tree/main/brand) (see [`BRAND_SPEC.md`](https://github.com/vo-enterprises/.github/blob/main/brand/BRAND_SPEC.md)). Typography uses SIL OFL 1.1 fonts (**Fraunces Italic** + **Plus Jakarta Sans**), outlined to vectors inside all SVGs.
-
----
-
 <div align="center">
 
 **Vo Enterprises, Inc.** · Delaware, USA
