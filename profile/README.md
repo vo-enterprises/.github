@@ -1,27 +1,25 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/vo-lockup-dark-2400.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/vo-lockup-light-2400.png">
-  <img alt="Vo Enterprises" src="./assets/vo-lockup-light-2400.png" width="420">
+<source media="(prefers-color-scheme: dark)" srcset="./assets/vo-lockup-dark-2400.png">
+<source media="(prefers-color-scheme: light)" srcset="./assets/vo-lockup-light-2400.png">
+<img alt="Vo Enterprises" src="./assets/vo-lockup-light-2400.png" width="420">
 </picture>
 
 Vo Enterprises, Inc. is the parent company behind **OpenCourtVision** and the ventures that follow it — building software that gives individual athletes the production quality of professional sports broadcasting.
 
 ## Flagship
 
-<a href="https://github.com/vo-enterprises/OpenCourtVision">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/ocv-lockup-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/ocv-lockup-light.svg">
-    <img alt="OpenCourtVision" src="./assets/ocv-lockup-light.svg" width="300">
-  </picture>
-</a>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/ocv-lockup-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="./assets/ocv-lockup-light.svg">
+<img alt="OpenCourtVision" src="./assets/ocv-lockup-light.svg" width="300">
+</picture>
 
-Local tennis and padel match-video engine: point detection, automatic highlights, and score tracking. Analysis runs on-device — fast, private, and works on any court. MIT licensed and open to contributors.
+Local tennis and padel match-video engine: point detection, automatic highlights, and score tracking. Analysis runs on-device — fast, private, and works on any court. Proprietary software, developed privately by the Vo Enterprises team.
 
 ## Principles
 
 - Press record; the software does the rest.
 - Local-first: your footage stays on your machine.
-- Open core: the code is MIT, so anyone can build on it.
+- Private by default: your footage and our code stay protected.
 
 More ventures to come.
