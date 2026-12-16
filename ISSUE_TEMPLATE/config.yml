@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security Vulnerability
+    url: https://github.com/vo-enterprises/.github/blob/main/SECURITY.md
+    about: Please report security issues privately using our Security Policy.
+  - name: Support & General Inquiries
+    url: https://github.com/vo-enterprises/.github/blob/main/SUPPORT.md
+    about: Where to get help or contact Vo Enterprises, Inc.
