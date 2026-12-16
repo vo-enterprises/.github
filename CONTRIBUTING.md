@@ -1,11 +1,11 @@
 # Contributing to Vo Enterprises
 
-Thanks for your interest in contributing to **Vo Enterprises, Inc.** open-source projects!
+Thanks for your interest in contributing to **Vo Enterprises, Inc.** projects!
 
 ## Where to Start
 
-- **Flagship project:** [OpenCourtVision](https://github.com/vo-enterprises/OpenCourtVision) — local tennis & padel match-video engine.
-- **Starter tasks:** Look for issues labeled [`good first issue`](https://github.com/vo-enterprises/OpenCourtVision/issues?q=label%3A%22good+first+issue%22) or `help wanted`.
+- **Flagship project:** **OpenCourtVision**, a local tennis & padel match-video engine. Proprietary software, developed privately by the Vo Enterprises, Inc. team.
+- **Starter tasks:** For public repositories, look for issues labeled `good first issue` or `help wanted`.
 - **Questions or ideas:** Open an issue in the relevant repository before starting large changes so we can align on scope and design.
 
 ## Pull Request Workflow
@@ -26,7 +26,7 @@ Across Vo Enterprises projects, we optimize for:
 
 ## Licensing
 
-Unless a repository specifies otherwise, open-source repositories under `vo-enterprises` are licensed under the **MIT License**. By submitting a pull request, you agree that your contributions will be licensed under the same license as the target repository.
+Unless a repository specifies otherwise, open-source repositories under `vo-enterprises` are licensed under the **MIT License**. OpenCourtVision is proprietary software, developed privately by the Vo Enterprises, Inc. team. By submitting a pull request, you agree that your contributions will be licensed under the same license as the target repository.
 
 ## Code of Conduct
 
